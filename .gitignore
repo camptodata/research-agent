@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+credentials.json
+token.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+results/
+*.log
+.DS_Store
+Thumbs.db
+docs/superpowers/

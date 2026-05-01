@@ -1,0 +1,26 @@
+{
+  "name": "research-agent",
+  "version": "0.1.0",
+  "description": "Multi-agent research engine — LLM-decomposed task plans, topological worker dispatch, hard budget caps on LLM/SERP/scraping calls, gap-detection feedback loop.",
+  "main": "dist/index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/camptodata/research-agent"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "ts-node scripts/run.ts",
+    "example": "ts-node scripts/run_example.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.5.0"
+  }
+}
